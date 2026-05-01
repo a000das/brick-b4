@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Brick Breaker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen">
+    <h1>BRICK BREAKER</h1>
+    <button id="startBtn">START GAME</button>
+</div>
+
+<div class="game-wrapper hidden" id="gameUI">
+
+    <!-- SIDE PANEL (desktop) / TOP BAR (mobile) -->
+    <div class="side-panel">
+        <div class="stat-block">
+            <h3>LEVEL</h3>
+            <div id="stars">★ ☆ ☆</div>
+        </div>
+        <div class="stat-block">
+            <h3>SCORE</h3>
+            <div id="score">0</div>
+        </div>
+        <div class="stat-block">
+            <h3>LIVES</h3>
+            <div id="lives">❤️ ❤️ ❤️</div>
+        </div>
+        <div class="stat-block">
+            <h3>TIME</h3>
+            <div id="time">0.0 s</div>
+        </div>
+        <div class="stat-block">
+            <button id="pauseBtn">⏸ Pause</button>
+        </div>
+    </div>
+
+    <div class="game-area">
+        <div class="game-container">
+            <canvas id="gameCanvas"></canvas>
+            <div id="gameOver">GAME OVER!!</div>
+        </div>
+
+        <!-- MOBILE TOUCH CONTROLS -->
+        <div class="mobile-controls" id="mobileControls">
+            <button class="ctrl-btn" id="leftBtn">◀</button>
+            <button class="ctrl-btn" id="pauseMobileBtn">⏸</button>
+            <button class="ctrl-btn" id="rightBtn">▶</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
